@@ -30,6 +30,9 @@
 <p>Yedekleme için uygulama yalnız <code>drive.appdata</code> iznini ister. Bu izinle ABC, Drive'ında yalnız kendine ait gizli bir uygulama klasörüne erişebilir; diğer Drive dosyalarını göremez. Yedek telefonda AES-256-GCM ile şifrelenir ve Drive'a şifreli dosya olarak yüklenir. Şifreleme anahtarı telefonunda ve Google'ın Block Store hizmetinde ya da senin sakladığın kurtarma kodunda durur; biz anahtara erişemeyiz. Yedekleri istediğin zaman Google Drive ayarlarındaki "Uygulamaları yönet" bölümünden silebilirsin.</p>
 <p>ABC'nin Google API'lerinden aldığı bilgileri kullanması ve başka uygulamalara aktarması, Sınırlı Kullanım (Limited Use) şartları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uyar.</p>
 
+<h2>Google Takvim</h2>
+<p>Google Takvim'i bağlamayı seçersen ABC <code>calendar.events</code> ve <code>calendar.calendarlist.readonly</code> izinlerini ister. Takvim listen ve etkinliklerin doğrudan telefonuna indirilir ve orada saklanır; ABC'de oluşturduğun etkinlikler senin seçtiğin Google takvimine yazılır. Görevler takvime gönderilmez. Bu veriler hiçbir sunucumuza gitmez. Bağlantıyı istediğin zaman uygulamadan kesebilirsin; kesince Google'dan gelen etkinlikler telefondan silinir.</p>
+
 <h2>Sesle giriş</h2>
 <p>Mikrofon düğmesini kullanırsan konuşman, telefonun kendi konuşma tanıma hizmetiyle (çoğu telefonda Google) yazıya çevrilir. ABC ses kaydı saklamaz; yalnız ortaya çıkan yazıyı işler.</p>
 
@@ -53,6 +56,7 @@
 <p><strong>Google Sign-In:</strong> if you sign in, the app receives your Google account name, email address and profile photo, used only on your phone to show your account.</p>
 <p><strong>Google Drive backup:</strong> the app requests only the <code>drive.appdata</code> scope, which lets ABC access its own hidden app folder in your Drive and nothing else. Backups are encrypted on your phone with AES-256-GCM before upload. The key stays on your phone and in Google Block Store or in the recovery code you keep; we never have access to it. You can delete backups at any time from Drive settings ("Manage apps").</p>
 <p>ABC's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>Google Calendar:</strong> if you connect it, ABC requests the <code>calendar.events</code> and <code>calendar.calendarlist.readonly</code> scopes. Your calendar list and events are downloaded directly to your phone and stored there; events you create in ABC are written to the Google calendar you choose. Tasks are never sent. None of this reaches any server of ours. You can disconnect at any time; imported events are then removed from the phone.</p>
 <p><strong>Voice input:</strong> speech is converted to text by your phone's speech recognition service (Google on most phones). ABC does not store audio.</p>
 <p><strong>Deleting data:</strong> uninstalling removes local data; Drive backups can be deleted from Drive's "Manage apps". You can revoke access at <a href="https://myaccount.google.com/permissions">Google account permissions</a>.</p>
 <p><strong>Contact:</strong> <a href="mailto:dralibugraaslan@gmail.com">dralibugraaslan@gmail.com</a></p>
